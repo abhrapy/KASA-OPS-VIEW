@@ -1,0 +1,22 @@
+export const COURIERS = [
+  "Maruti Road",
+  "Maruti Air",
+  "NESPL Cargo (Direct Vehicle)",
+  "Kochar Logistics (Airport to Airport)",
+  "Train (Lakshya Cargo)",
+  "Blue Dart Air - DP",
+  "Blue Dart Air - Apex",
+  "Blue Dart Air",
+  "Blue Dart Road",
+  "Bus (National Transport)",
+  "Bus (JBR)",
+  "Bus (Morning Start)",
+  "Bus (Jabbar Travels)",
+  "Bus (Sharma Travels)",
+  "Bus (MR Travels)",
+  "Bus (Raj Ratan Travels)",
+  "Delhivery - Air",
+  "Delhivery - Road",
+  "Porter",
+  "Mahalakshmi Transport (Direct Vehicle)"
+] as const;

@@ -1,0 +1,59 @@
+{
+  "name": "kasa-ops",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit --incremental false",
+    "test:e2e": "playwright test",
+    "test:unit": "playwright test --config=playwright.unit.config.ts",
+    "verify:pptx-dependency": "node tools/dependency-smoke.mjs",
+    "clean": "node -e \"const fs = require('fs'); ['.next', 'tsconfig.tsbuildinfo'].forEach((p) => fs.rmSync(p, { recursive: true, force: true }));\""
+  },
+  "dependencies": {
+    "@hookform/resolvers": "6.0.2",
+    "@supabase/supabase-js": "^2.49.1",
+    "@tanstack/react-query": "^5.51.23",
+    "@tanstack/react-table": "^8.20.5",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.446.0",
+    "next": "16.4.6",
+    "next-themes": "^0.4.6",
+    "papaparse": "^5.5.4",
+    "pptxgenjs": "^3.12.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.53.0",
+    "sonner": "^1.5.0",
+    "tailwind-merge": "^2.5.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^22.5.4",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "typescript": "^5.6.2"
+  },
+  "overrides": {
+    "image-size": "2.0.4",
+    "source-map-js": "1.2.2",
+    "postcss-selector-parser": "6.1.5",
+    "minimatch": "11.0.1"
+  }
+}
